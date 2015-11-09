@@ -8,9 +8,9 @@ Mike:
 1) Keep writing tests.
 
 Emily/Iain/Paiman:
-1) Finish HTML/CSS
-2) Clean up style attributes in HTML -> move to CSS files as tags, classes, IDs, etc.
-2) Add in Javascript/jQuery alerts for invalid input
+1) Finish HTML/CSS<br>
+2) Clean up style attributes in HTML -> move to CSS files as tags, classes, IDs, etc.<br>
+3) Add in Javascript/jQuery alerts for invalid input
 
 Emily:
 1) Finish wireframes.
